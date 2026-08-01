@@ -1,5 +1,5 @@
 loadstring(game:HttpGet('https://raw.githubusercontent.com/hzxcur/admin/refs/heads/main/tuff'))()
-loadstring(game:HttpGet('https://raw.githubusercontent.com/hzxcur/admin/refs/heads/main/z'))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/hzxcur/admin/refs/heads/main/zz'))()
 
 
 local success, err = pcall(function()
@@ -4187,6 +4187,15 @@ end
 
 CMDs = {}
 CMDs[#CMDs + 1] = {NAME = '------------🛠️-------------', DESC = ''}
+CMDs[#CMDs + 1] = {NAME = 'Heliz', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'NewDih3', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'NewDih2', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'NewDih', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'NewGun', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'GuitarTool', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'CardboardRobot', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'DaDih', DESC = 'Only works on keystone obv'}
+CMDs[#CMDs + 1] = {NAME = 'BGun', DESC = 'Only works on keystone obv'}
 CMDs[#CMDs + 1] = {NAME = 'Freakmode', DESC = 'Only works on keystone obv'}
 CMDs[#CMDs + 1] = {NAME = 'InvisibleUser', DESC = 'Only works on keystone obv'}
 CMDs[#CMDs + 1] = {NAME = 'StopM', DESC = 'Only works on keystone obv'}
@@ -4196,11 +4205,10 @@ CMDs[#CMDs + 1] = {NAME = 'AntiVoid', DESC = 'prevents you from dieing to the vo
 CMDs[#CMDs + 1] = {NAME = 'animationz / animz [ID] ', DESC = 'this way u put it in your own emotes and dont have to wait for me to update'}
 CMDs[#CMDs + 1] = {NAME = 'enableemotestealer ', DESC = 'hover over them click on them and it copies the anim to your clipboard watch the vid'}
 CMDs[#CMDs + 1] = {NAME = 'disableemotestealer ', DESC = 'dont gotta  explain'}
-CMDs[#CMDs + 1] = {NAME = 'enablefreakyattach ', DESC = 'works best with high UNC so get a better executor for less delay'}
-CMDs[#CMDs + 1] = {NAME = 'disablefreakyattach ', DESC = 'it stops'}
 
 CMDs[#CMDs + 1] = {NAME = 'EVERYTHING BELOW THESE IS Emotes', DESC = ''}
 CMDs[#CMDs + 1] = {NAME = '-------------------🕺---------------------------',DESC = ''}
+CMDs[#CMDs + 1] = {NAME = 'FreakyShake2', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'FreakyShake', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'WhatchuGonnaDo', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'YUGottaBLikeThat', DESC = 'Emote Keybind If you want'}
@@ -4212,54 +4220,81 @@ CMDs[#CMDs + 1] = {NAME = 'HITTHESEALION', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Tyranno', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TEXBEND', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'POPDATTHANG', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'KingNasir', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'KickingFlavors', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'ScubaTrend', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'PYTEmote', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'SharpsTiramisu', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'MaradonaJuggle', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'MePregunto', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Supremesplits', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'VampirePose', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Flippingitup', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'GoCrazy', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'YujiJumping', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Madi2Shotty', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'DanceAllNight', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'UrbanDance', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'ShakinTurkey', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'LoquerioFunk', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'NeedyBalance', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'ColdSway', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Jboolinemote', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'ShakinThatMud', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'SideKick', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Circlesway', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'WannaSeeMe', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'NOHANDS', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TismallahEmote', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'SharpsHealthyShake', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'SharpHarderDance', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'SharpOneDance', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'MingleGameDance', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'RingProposal', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'NightOut', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'RUDE', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'NeedyHipSway', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Shyhipsway', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'NeedyBackflip', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'BentOver', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'NeedyBouncyCircle', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'GiveTop', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Shakinturkey4', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'BecomeTall', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'HITHATMUD', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'ShakinTurkey2', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'HorseRiding', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'NeckRoll', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'ISeeKareem', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'UziWannaRock', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'InvisZ', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Serioushipmovement', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'ShakinTurkey3', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TwentyOnePilot1', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TwentyOnePilot2', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TwentyOnePilot3', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TwentyOnePilot4', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'CHandstand', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Shakedat', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'JumpOnFace', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'XO', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'ThankYou5', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'WithoutYou', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'Thankyouz3', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TallWalk', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'StreetGlide', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'MoneyHopSpin', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'JasonVorheesEmote', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'TripOut3', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'RunnyDance', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'FeralHipSway', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'MonaLisa', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Spiderman', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Assumptions', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Punching', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'FloridaStickDance', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'SOMUPPIE', DESC = 'Emote Keybind If you want'}
+CMDs[#CMDs + 1] = {NAME = 'FancyFeetUNI', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'ArchHandstand', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'Poseontheopps', DESC = 'Emote Keybind If you want'}
 CMDs[#CMDs + 1] = {NAME = 'BackflipintoaSplit', DESC = 'Emote Keybind If you want'}
@@ -13191,281 +13226,17 @@ addcmd("animationz", {"animz"}, function(args, speaker)
     track.TimePosition = 0
 
 end)
-
-local WelderEnabled = false
-local WelderConnection = nil
-local WelderHighlight = nil
-local WelderWeld = nil
-local WelderAnimTrack = nil
-local WelderCharConnection = nil
-local WelderTargetPlayer = nil
-local WelderGui = nil
-
-local DEFAULT_OFFSET = CFrame.new(0, 3, -1)
-local weldcopyvelocity = true
-
-local function getTargetRoot(character)
-    if not character then return nil end
-    local humanoid = character:FindFirstChildOfClass("Humanoid")
-    if not humanoid then return nil end
-    if humanoid.RigType == Enum.HumanoidRigType.R15 then
-        return character:FindFirstChild("UpperTorso") or character:FindFirstChild("HumanoidRootPart")
-    else
-        return character:FindFirstChild("Torso") or character:FindFirstChild("HumanoidRootPart")
+addcmd('FreakyShake2', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
     end
-end
-
-local function WeldTo(TargetPart, Offset, Speaker)
-    local Character = Speaker.Character
-    if not Character then return nil end
-
-    local Humanoid = Character:FindFirstChildOfClass("Humanoid")
-    local Root = Character:FindFirstChild("HumanoidRootPart") or (Humanoid and Humanoid.RootPart)
-    if not Root or not Humanoid then return nil end
-
-    local Weld = {}
-    local Connection = nil
-
-    for _, v in pairs(Character:GetDescendants()) do
-        if v:IsA("BasePart") then
-            v.CanCollide = false
-            v.Massless = true
-        end
-    end
-
-    Connection = game:GetService("RunService").Heartbeat:Connect(function()
-        if not Character.Parent or not TargetPart.Parent then
-            if Weld.Destroy then Weld:Destroy() end
-            return
-        end
-        Root.CFrame = TargetPart.CFrame * Offset
-        if weldcopyvelocity then
-            Root.AssemblyLinearVelocity = TargetPart.AssemblyLinearVelocity
-            Root.AssemblyAngularVelocity = TargetPart.AssemblyAngularVelocity
-        end
-        if sethiddenproperty then
-            pcall(function()
-                sethiddenproperty(Root, "PhysicsRepRootPart", TargetPart)
-            end)
-        end
-    end)
-
-    function Weld:Destroy()
-        if Connection then Connection:Disconnect() end
-        if Root then
-            Root.AssemblyLinearVelocity = Vector3.zero
-            Root.AssemblyAngularVelocity = Vector3.zero
-        end
-    end
-
-    return Weld
-end
-
-local function doWeld(targetPlayer, speaker)
-    if not targetPlayer or not targetPlayer.Character then return end
-    local TRoot = getTargetRoot(targetPlayer.Character)
-    if not TRoot then return end
-
-    if WelderWeld then WelderWeld:Destroy() end
-
-    task.spawn(function()
-        workspace.FallenPartsDestroyHeight = 0/0
-        WelderWeld = WeldTo(TRoot, DEFAULT_OFFSET, speaker)
-
-        if WelderWeld then
-            local character = speaker.Character
-            if character then
-                local animator = character:FindFirstChildWhichIsA("Animator", true)
-                if animator then
-                    local anim = Instance.new("Animation")
-                    anim.AnimationId = "rbxassetid://135651261003331"
-                    WelderAnimTrack = animator:LoadAnimation(anim)
-                    WelderAnimTrack:AdjustSpeed(10)
-                    WelderAnimTrack:Play()
-                end
-            end
-            if WelderGui then
-                WelderGui.Visible = true
-            end
-        end
-    end)
-end
-
-local function stopWeld(speaker)
-    if WelderWeld then
-        WelderWeld:Destroy()
-        WelderWeld = nil
-    end
-    if WelderAnimTrack then
-        WelderAnimTrack:Stop()
-        WelderAnimTrack:Destroy()
-        WelderAnimTrack = nil
-    end
-    if WelderCharConnection then
-        WelderCharConnection:Disconnect()
-        WelderCharConnection = nil
-    end
-    WelderTargetPlayer = nil
-
-    -- Refresh animations
-    local character = speaker.Character
-    if character then
-        local humanoid = character:FindFirstChildOfClass("Humanoid")
-        local animate = character:FindFirstChild("Animate")
-        if humanoid and animate then
-            animate.Disabled = true
-            for _, v in ipairs(humanoid:GetPlayingAnimationTracks()) do
-                v:Stop()
-            end
-            animate.Disabled = false
-        end
-    end
-
-    if WelderGui then
-        WelderGui.Visible = false
-    end
-end
-
-addcmd('enablefreakyattach', {}, function(args, speaker)
-    if WelderEnabled then return end
-    WelderEnabled = true
-
-    local mouse = player:GetMouse()
-
-    -- Highlight
-    WelderHighlight = Instance.new("Highlight")
-    WelderHighlight.FillTransparency = 0.5
-    WelderHighlight.OutlineTransparency = 0
-    WelderHighlight.OutlineColor = Color3.fromRGB(255, 100, 0)
-    WelderHighlight.FillColor = Color3.fromRGB(255, 100, 0)
-    WelderHighlight.Parent = game.CoreGui
-
-    -- Stop button GUI
-    local screenGui = Instance.new("ScreenGui")
-    screenGui.Name = "WelderGui"
-    screenGui.ResetOnSpawn = false
-    screenGui.Parent = game.CoreGui
-    WelderGui = screenGui
-
-    local stopButton = Instance.new("TextButton")
-    stopButton.Size = UDim2.new(0, 160, 0, 42)
-    stopButton.Position = UDim2.new(0.5, -80, 0.9, -21)
-    stopButton.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
-    stopButton.TextColor3 = Color3.fromRGB(240, 240, 240)
-    stopButton.Text = "STOP"
-    stopButton.Font = Enum.Font.GothamBold
-    stopButton.TextSize = 13
-    stopButton.BorderSizePixel = 0
-    stopButton.AutoButtonColor = false
-    stopButton.Visible = false
-    stopButton.Parent = screenGui
-
-    local corner = Instance.new("UICorner")
-    corner.CornerRadius = UDim.new(0, 6)
-    corner.Parent = stopButton
-
-    local stroke = Instance.new("UIStroke")
-    stroke.Color = Color3.fromRGB(60, 60, 60)
-    stroke.Thickness = 1
-    stroke.Parent = stopButton
-
-    local label = Instance.new("TextLabel")
-    label.Size = UDim2.new(1, 0, 0, 10)
-    label.Position = UDim2.new(0, 0, 0, 6)
-    label.BackgroundTransparency = 1
-    label.TextColor3 = Color3.fromRGB(120, 120, 120)
-    label.Text = "WELDED"
-    label.Font = Enum.Font.Gotham
-    label.TextSize = 9
-    label.Parent = stopButton
-
-    WelderGui = stopButton
-
-    stopButton.MouseEnter:Connect(function()
-        stopButton.BackgroundColor3 = Color3.fromRGB(28, 28, 28)
-        stroke.Color = Color3.fromRGB(200, 200, 200)
-    end)
-    stopButton.MouseLeave:Connect(function()
-        stopButton.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
-        stroke.Color = Color3.fromRGB(60, 60, 60)
-    end)
-    stopButton.MouseButton1Click:Connect(function()
-        stopWeld(speaker)
-    end)
-
-    -- Hover loop
-    task.spawn(function()
-        while WelderEnabled do
-            task.wait()
-            local target = mouse.Target
-            if target then
-                local character = target:FindFirstAncestorOfClass("Model")
-                if character and game.Players:GetPlayerFromCharacter(character) and character ~= speaker.Character then
-                    WelderHighlight.Adornee = character
-                else
-                    WelderHighlight.Adornee = nil
-                end
-            else
-                WelderHighlight.Adornee = nil
-            end
-        end
-    end)
-
-    -- Click to weld
-    WelderConnection = mouse.Button1Down:Connect(function()
-        local target = mouse.Target
-        if not target then return end
-
-        local character = target:FindFirstAncestorOfClass("Model")
-        if not character then return end
-
-        local targetPlayer = game.Players:GetPlayerFromCharacter(character)
-        if not targetPlayer or targetPlayer == speaker then return end
-
-        -- Disconnect old respawn listener
-        if WelderCharConnection then
-            WelderCharConnection:Disconnect()
-            WelderCharConnection = nil
-        end
-
-        WelderTargetPlayer = targetPlayer
-
-        -- Re-weld on respawn
-        WelderCharConnection = targetPlayer.CharacterAdded:Connect(function()
-            task.wait(0.5)
-            doWeld(targetPlayer, speaker)
-        end)
-
-        -- Unweld if they leave
-        targetPlayer.AncestryChanged:Connect(function()
-            if not targetPlayer.Parent then
-                stopWeld(speaker)
-            end
-        end)
-
-        doWeld(targetPlayer, speaker)
-    end)
+    anim.AnimationId = "rbxassetid://131251167981611"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
 end)
-
-addcmd('disablefreakyattach', {}, function(args, speaker)
-    WelderEnabled = false
-
-    if WelderConnection then
-        WelderConnection:Disconnect()
-        WelderConnection = nil
-    end
-    if WelderHighlight then
-        WelderHighlight:Destroy()
-        WelderHighlight = nil
-    end
-
-    stopWeld(speaker)
-
-    if WelderGui and WelderGui.Parent then
-        WelderGui.Parent:Destroy()
-    end
-end)
-
 addcmd('FreakyShake', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -13597,6 +13368,30 @@ addcmd('POPDATTHANG', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
+addcmd('KingNasir', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://125822660946557"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('KickingFlavors', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://85915181257160"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
 addcmd('ScubaTrend', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -13608,7 +13403,17 @@ addcmd('ScubaTrend', {}, function(args, speaker)
     track:Play(.1,1,1)
     track.TimePosition = 0
 end)
-
+addcmd('SharpsTiramisu', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://112983247060160"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('MaradonaJuggle', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13658,6 +13463,29 @@ addcmd('VampirePose', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
+addcmd('Flippingitup', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://89637086626278"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('GoCrazy', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://97659568678082"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('YujiJumping', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13705,6 +13533,28 @@ addcmd('UrbanDance', {}, function(args, speaker)
     track:Play(.1,1,1)
     track.TimePosition = 0
 end)
+addcmd('NeedyBalance', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://121962807745153"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+addcmd('ColdSway', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://119831344758975"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 addcmd('Jboolinemote', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -13717,7 +13567,17 @@ addcmd('Jboolinemote', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
-
+addcmd('ShakinThatMud', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://105045174580620"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('SideKick', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13766,7 +13626,17 @@ addcmd('TismallahEmote', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
-
+addcmd('SharpsHealthyShake', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://114576241605744"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('SharpHarderDance', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13840,8 +13710,111 @@ addcmd('RUDE', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
+addcmd('NeedyHipSway', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://98378926261080"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
+addcmd('Shyhipsway', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://132207878267539"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
+addcmd('NeedyBackflip', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://95336639914949"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('BentOver', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://124175253376677"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('NeedyBouncyCircle', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://138568746447408"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('GiveTop', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://74718473673561"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+addcmd('HITHATMUD', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://138396940249046"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+addcmd('ShakinTurkey2', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://123008900156782"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
+addcmd('HorseRiding', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://118978395896588"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('NeckRoll', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13855,7 +13828,17 @@ addcmd('NeckRoll', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
-
+addcmd('ISeeKareem', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://75102269016170"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('UziWannaRock', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -13927,7 +13910,17 @@ addcmd('CHandstand', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
-
+addcmd('Shakedat', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://119680445854359"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 addcmd('JumpOnFace', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -13950,7 +13943,17 @@ addcmd('XO', {}, function(args, speaker)
     track:Play(.1,1,1)
     track.TimePosition = 0
 end)
-
+addcmd('ThankYou5', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://98855001084305"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 addcmd('WithoutYou', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -14102,7 +14105,17 @@ addcmd('Punching', {}, function(args, speaker)
     track.TimePosition = 0
 end)
 
-
+addcmd('Serioushipmovement', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://132234238425372"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 addcmd('FloridaStickDance', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -14126,7 +14139,17 @@ addcmd('SOMUPPIE', {}, function(args, speaker)
     track:Play(.1,1,1)
     track.TimePosition = 0
 end)
-
+addcmd('FancyFeetUNI', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://92653464238970"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
 
 addcmd('ArchHandstand', {}, function(args, speaker)
     local anim = Instance.new("Animation")
@@ -14443,6 +14466,18 @@ addcmd('TallScarySkinwalker', {}, function(args, speaker)
     track:Play(.1,1,1)
     track.TimePosition = 0
 end)
+addcmd('Thankyouz3', {}, function(args, speaker)
+    local anim = Instance.new("Animation")
+    for _, track in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+        speaker.Character.Animate.Disabled = true
+    end
+    anim.AnimationId = "rbxassetid://112281858314881"
+    local track = speaker.Character.Humanoid:LoadAnimation(anim)
+    track:Play(.1,1,1)
+    track.TimePosition = 0
+end)
+
 addcmd('GhostsCaporales', {}, function(args, speaker)
     local anim = Instance.new("Animation")
     for _, t in pairs(speaker.Character.Humanoid:GetPlayingAnimationTracks()) do
@@ -16298,6 +16333,17 @@ addcmd('SmoothCriminal',{},function(args, speaker)
      hit.TimePosition = 0
 end)
 
+addcmd('Circlesway',{},function(args, speaker)
+	 hitAnim = Instance.new("Animation")
+     for i, track in pairs (game.Players.LocalPlayer.Character.Humanoid:GetPlayingAnimationTracks()) do
+         track:Stop()
+         game.Players.LocalPlayer.Character.Animate.Disabled = true
+     end
+     hitAnim.AnimationId = "rbxassetid://135628169111597"
+     hit = speaker.Character:FindFirstChildOfClass('Humanoid'):LoadAnimation(hitAnim)
+     hit:Play(.1, 1, 1)
+     hit.TimePosition = 0
+end)
 
 addcmd('sharpshulahoop',{},function(args, speaker)
 	 hitAnim = Instance.new("Animation")
@@ -16912,6 +16958,17 @@ addcmd('JasonVorheesJumpMeme',{},function(args, speaker)
          game.Players.LocalPlayer.Character.Animate.Disabled = true
      end
      hitAnim.AnimationId = "rbxassetid://132748130295692"
+     hit = speaker.Character:FindFirstChildOfClass('Humanoid'):LoadAnimation(hitAnim)
+     hit:Play(.1, 1, 1)
+     hit.TimePosition = 0
+end)
+addcmd('JasonVorheesEmote',{},function(args, speaker)
+	 hitAnim = Instance.new("Animation")
+     for i, track in pairs (game.Players.LocalPlayer.Character.Humanoid:GetPlayingAnimationTracks()) do
+         track:Stop()
+         game.Players.LocalPlayer.Character.Animate.Disabled = true
+     end
+     hitAnim.AnimationId = "rbxassetid://135090837054063"
      hit = speaker.Character:FindFirstChildOfClass('Humanoid'):LoadAnimation(hitAnim)
      hit:Play(.1, 1, 1)
      hit.TimePosition = 0
@@ -24057,6 +24114,124 @@ addcmd('InvisibleUser', {}, function(args, speaker)
 end)
 
 
+addcmd('DaDih', {}, function(args, speaker)
+
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    ---------------------------------------------------
+    -- 🔥 STOP DEFAULT ANIMS
+    ---------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    ---------------------------------------------------
+    -- 🔥 ANIMATIONS
+    ---------------------------------------------------
+
+    local function loadAnim(id, timePos, speed, looped)
+        local anim = Instance.new("Animation")
+        anim.AnimationId = id
+
+        local track = humanoid:LoadAnimation(anim)
+        track:Play()
+        track.TimePosition = timePos or 0
+        track:AdjustSpeed(speed or 1)
+        track.Looped = looped or false
+
+        return track
+    end
+
+    -- animation 1 (pose)
+    local anim1 = loadAnim("rbxassetid://698251653", 0.57, 0.2, true)
+
+    -- keep it frozen at that pose
+    task.spawn(function()
+        while anim1.IsPlaying do
+            anim1.TimePosition = 0.57
+            task.wait(0.2)
+        end
+    end)
+
+    -- animation 2 (freeze)
+    loadAnim("rbxassetid://9830680869", 5.10, 0, false)
+
+    -- animation 3 (walk loop)
+    loadAnim("rbxassetid://0", 0, 0.3, true)
+
+    ---------------------------------------------------
+    -- 🔥 TOOLS
+    ---------------------------------------------------
+
+    local tools = {
+        {
+            name = "Donate",
+            pos = Vector3.new(0, 0.3, 0),
+            rot = Vector3.new(-0.34906584, -0.52359879, -3.1415925)
+        },
+        {
+            name = "Burger",
+            pos = Vector3.new(-1, 0, 0),
+            rot = Vector3.new(0, 0.52359879, 0)
+        },
+        {
+            name = "Burger",
+            pos = Vector3.new(0.8, 0, 0.2),
+            rot = Vector3.new(0.34906584, 0.52359879, 0)
+        },
+        {
+            name = "Bat",
+            pos = Vector3.new(0.1, 0.1, -4),
+            rot = Vector3.new(1.91986215, 0, 0.17453293)
+        }
+    }
+
+    local collectedTools = {}
+
+    -- Equip + grip
+    for _, t in ipairs(tools) do
+        local tool = backpack:FindFirstChild(t.name) or char:FindFirstChild(t.name)
+
+        if tool and tool:IsA("Tool") then
+            tool.Parent = char
+            task.wait(0.1)
+
+            tool.Grip = CFrame.new(t.pos) *
+                CFrame.Angles(t.rot.X, t.rot.Y, t.rot.Z)
+
+            table.insert(collectedTools, {tool = tool, pos = t.pos, rot = t.rot})
+        end
+    end
+
+    -- Unequip
+    for _, t in ipairs(collectedTools) do
+        t.tool.Parent = backpack
+        task.wait(0.1)
+    end
+
+    -- Re-equip (forces replication)
+    for _, t in ipairs(collectedTools) do
+        t.tool.Parent = char
+        task.wait(0.1)
+
+        t.tool.Grip = CFrame.new(t.pos) *
+            CFrame.Angles(t.rot.X, t.rot.Y, t.rot.Z)
+    end
+
+end)
 
 
 
@@ -24157,9 +24332,1338 @@ addcmd('FaceTongueOut', {}, function(args, speaker)
 end)
 
 
+addcmd('CardboardRobot', {}, function(args, speaker)
+
+    local player = game.Players.LocalPlayer
+    local character = player.Character or player.CharacterAdded:Wait()
+    local humanoid = character:FindFirstChildOfClass("Humanoid")
+    local backpack = player:WaitForChild("Backpack")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM TOP NOTIFICATION
+    --------------------------------------------------
+
+    local function notify(title, text, duration)
+
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+
+    local tools = {
+        { name = "Cardboard", pos = Vector3.new(-3, 6, -1.5), rot = Vector3.new(-1.6755, -0.0349, 0.0698) },
+        { name = "Cardboard", pos = Vector3.new(-3, 2.7, 4.7), rot = Vector3.new(-0.0698, -0.0349, 0.0698) },
+        { name = "Cardboard", pos = Vector3.new(-3, 3.1, -1.3), rot = Vector3.new(-1.6581, 0, 0.0873) },
+        { name = "Cardboard", pos = Vector3.new(-3, 3.0, 1.6), rot = Vector3.new(-1.6755, -0.0349, 0.0698) },
+        { name = "Cardboard", pos = Vector3.new(-3, -6.2, -0.7), rot = Vector3.new(1.3963, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-3, -3.0, -4.72), rot = Vector3.new(1.5708, 0.0244, 0.0349) },
+        { name = "Cardboard", pos = Vector3.new(-3.5, -6.0, 4.3), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-4, -6, -3.5), rot = Vector3.new(1.3963, -0.1396, 0) },
+        { name = "Cardboard", pos = Vector3.new(-1, -6.3, 4.5), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(2, -6.3, 4.6), rot = Vector3.new(0, 0, 0.0698) },
+        { name = "Cardboard", pos = Vector3.new(4.7, -6.4, 4.6), rot = Vector3.new(0, 0, 0.0349) },
+        { name = "Cardboard", pos = Vector3.new(5, 2, 5), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -3.2, 1.2), rot = Vector3.new(1.3963, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -6.1, 1.0), rot = Vector3.new(1.4835, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -3, -2.5), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -3, -5.3), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -6, -2.6), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(5, -6, -5.0), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(4, -6.1, -8), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-1.6, -6, -7.9), rot = Vector3.new(1.5708, 0, 0.0349) },
+        { name = "Cardboard", pos = Vector3.new(1, -6.1, -10.9), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-1.9, -6.2, -10.82), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(4, -6, -11), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1, -6, -13.9), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-2, -6, -13.8), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(3.9, -6, -14), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1, -6, -16.9), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-5, -6, -16), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(6.2, -6, -16.3), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(-7.6, -6, -16), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(9, -6, -16.4), rot = Vector3.new(1.5708, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1.2, -7, 8), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1.2, -7, 11), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1.2, -7, 14), rot = Vector3.new(0, 0, 0) },
+        { name = "Cardboard", pos = Vector3.new(1, -6, -8), rot = Vector3.new(1.5708, 0, 0) },
+    }
+
+    --------------------------------------------------
+    -- SMART TOOL COUNT
+    --------------------------------------------------
+
+    local availableTools = {}
+
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Cardboard" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    for _, obj in ipairs(character:GetChildren()) do
+        if obj.Name == "Cardboard" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local needed = #tools
+    local found = #availableTools
+
+    if found < needed then
+        notify("Cardboard Robot ❌", "You need "..(needed-found).." more Cardboards!", 5)
+        return
+    else
+        notify("Cardboard Robot ✅", "You have enough Cardboards! Building robot...", 4)
+    end
+
+    --------------------------------------------------
+    -- STOP DEFAULT ANIMS
+    --------------------------------------------------
+
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = character:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+
+    local equipped = {}
+
+    for i, toolData in ipairs(tools) do
+        local tool = availableTools[i]
+
+        tool.Parent = character
+        tool.Grip =
+            CFrame.new(toolData.pos) *
+            CFrame.Angles(toolData.rot.X, toolData.rot.Y, toolData.rot.Z)
+
+        table.insert(equipped, tool)
+    end
+
+    task.wait()
+
+    --------------------------------------------------
+    -- FROZEN ROBOT ANIMATION
+    --------------------------------------------------
+
+    local animation = Instance.new("Animation")
+    animation.AnimationId = "rbxassetid://673670434"
+
+    local track = humanoid:LoadAnimation(animation)
+    track:Play()
+    track.TimePosition = 3.58
+    track:AdjustSpeed(0)
+
+    --------------------------------------------------
+    -- FORCE REPLICATION
+    --------------------------------------------------
+
+    for _, tool in ipairs(equipped) do
+        tool.Parent = backpack
+    end
+
+    task.wait()
+
+    for i, tool in ipairs(equipped) do
+        local toolData = tools[i]
+
+        tool.Parent = character
+        tool.Grip =
+            CFrame.new(toolData.pos) *
+            CFrame.Angles(toolData.rot.X, toolData.rot.Y, toolData.rot.Z)
+    end
+
+end)
 
 
 
+
+
+
+
+
+addcmd('GuitarTool', {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+
+    local toolFound = false
+    local targetToolName = "Guitar"
+
+    local tool = backpack:FindFirstChild(targetToolName) or char:FindFirstChild(targetToolName)
+    if tool then
+        tool.Parent = char
+        task.wait(0.1)
+        tool.Grip = CFrame.new(Vector3.new(0, -0.9, -0.2)) * CFrame.Angles(0, 1.3962632417678834, 0)
+        toolFound = true
+
+        -- Unequip
+        local humanoid = char:FindFirstChildOfClass("Humanoid")
+        if humanoid then
+            humanoid:UnequipTools()
+            task.wait(0.2) -- small delay before re-equip
+            tool.Parent = char
+        end
+    end
+
+    if not toolFound then
+        warn("Tool not found: " .. targetToolName)
+        return
+    end
+
+    -- Play animations
+    local humanoid = char:FindFirstChildOfClass('Humanoid')
+    if not humanoid then
+        warn("Humanoid not found in character.")
+        return
+    end
+
+    for _, track in pairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+    char.Animate.Disabled = true
+
+    local animations = {
+        { id = "rbxassetid://10714393929", time = 0, speed = 2 },
+        { id = "rbxassetid://0", time = 1.0, speed = 0 },
+        { id = "rbxassetid://9830680869", time = 2.76, speed = 0 }
+    }
+
+    for _, data in ipairs(animations) do
+        local anim = Instance.new("Animation")
+        anim.AnimationId = data.id
+        local track = humanoid:LoadAnimation(anim)
+        track:Play()
+        track.TimePosition = data.time
+        track:AdjustSpeed(data.speed)
+    end
+end)
+
+
+
+addcmd("BGun", {}, function(args, speaker)
+    if not (speaker and speaker.Character and speaker.Character:FindFirstChildOfClass("Humanoid")) then return end
+
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = speaker.Character:FindFirstChildOfClass("Humanoid")
+
+    local toolConfigs = {
+        ["Donate"] = {
+            pos = Vector3.new(0, 1.4, 0),
+            rot = Vector3.new(-1.570796251296997, 0.3490659296512604, -3.1241393089294435)
+        },
+        ["Burger"] = {
+            pos = Vector3.new(1, -0.2, -1),
+            rot = Vector3.new(-1.5707963705062867, 1.326450228691101, 0)
+        },
+        ["Paint Brush"] = {
+            pos = Vector3.new(1, 0, 0.2),
+            rot = Vector3.new(1.5707963705062867, 1.2217304706573487, 0.03490658476948738)
+        }
+    }
+
+    local collectedTools = {}
+
+    -- Step 1: Equip and apply grip
+    for name, cfg in pairs(toolConfigs) do
+        local tool = backpack:FindFirstChild(name) or char:FindFirstChild(name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            if tool:IsA("Tool") then
+                tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            end
+            table.insert(collectedTools, {tool = tool, pos = cfg.pos, rot = cfg.rot})
+        end
+    end
+
+    -- Step 2: Unequip
+    for _, entry in ipairs(collectedTools) do
+        entry.tool.Parent = backpack
+        task.wait(0.1)
+    end
+
+    -- Step 3: Re-equip and apply grip again
+    for _, entry in ipairs(collectedTools) do
+        entry.tool.Parent = char
+        task.wait(0.1)
+        if entry.tool:IsA("Tool") then
+            entry.tool.Grip = CFrame.new(entry.pos) * CFrame.Angles(entry.rot.X, entry.rot.Y, entry.rot.Z)
+        end
+    end
+
+    -- Step 4: Stop all current animations except Walk
+    for _, track in pairs(char.Humanoid:GetPlayingAnimationTracks()) do
+        if track.Name ~= "Walk" then
+            track:Stop()
+        end
+    end
+
+    -- Step 5: Play custom animations
+    local function playFrozenAnim(animId, timePos)
+        local anim = Instance.new("Animation")
+        anim.AnimationId = "rbxassetid://" .. animId
+        local track = humanoid:LoadAnimation(anim)
+        track:Play()
+        track.TimePosition = timePos
+        track:AdjustSpeed(0)
+    end
+
+    -- Normal Play
+    local hitAnim = Instance.new("Animation")
+    hitAnim.AnimationId = "rbxassetid://4713633512"
+    local hit = humanoid:LoadAnimation(hitAnim)
+    hit:Play()
+    hit.TimePosition = 0
+
+    -- Frozen animations
+    playFrozenAnim("9830680869", 5.10)
+    playFrozenAnim("10714389396", 1.50)
+
+    -- Walk animation continues
+    local walkAnim = char:FindFirstChild("Animate") and char.Animate:FindFirstChild("Walk")
+    if walkAnim and walkAnim:IsA("Animation") then
+        humanoid:LoadAnimation(walkAnim):Play()
+    end
+end)
+
+
+addcmd("NewGun", {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM NOTIFICATION FUNCTION
+    --------------------------------------------------
+    local function notify(title, text, duration)
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+    local gripConfigs = {
+        { name = "Lipstick", pos = Vector3.new(-0.401, -0.201, 0), rot = Vector3.new(-3.142, -0.001, -3.142) },
+        { name = "Lipstick", pos = Vector3.new(-0.601, 0.5, 0.6), rot = Vector3.new(0, 0, 1.57) },
+        { name = "Lipstick", pos = Vector3.new(0, -0.201, -0.5), rot = Vector3.new(0, 1.57, 0) },
+        { name = "Lipstick", pos = Vector3.new(-2.701, -0.201, 0.5), rot = Vector3.new(0, -1.571, 0) },
+        { name = "Lipstick", pos = Vector3.new(-1.8, -0.201, 0.5), rot = Vector3.new(0, -1.571, 0) },
+        { name = "Lipstick", pos = Vector3.new(0.899, -0.201, -0.5), rot = Vector3.new(3.141, 1.553, 3.141) },
+        { name = "Lipstick", pos = Vector3.new(-0.101, -0.201, 0), rot = Vector3.new(0, 0.017, 0) },
+    }
+
+    --------------------------------------------------
+    -- SMART TOOL CHECK
+    --------------------------------------------------
+    local availableTools = {}
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+    for _, obj in ipairs(char:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local missingTools = {}
+    local requiredCounts = {}
+    for _, t in ipairs(gripConfigs) do
+        requiredCounts[t.name] = (requiredCounts[t.name] or 0) + 1
+    end
+    for toolName, count in pairs(requiredCounts) do
+        local found = 0
+        for _, obj in ipairs(availableTools) do
+            if obj.Name == toolName then
+                found = found + 1
+            end
+        end
+        if found < count then
+            missingTools[toolName] = count - found
+        end
+    end
+
+    if next(missingTools) then
+        local missingMsg = ""
+        for toolName, amt in pairs(missingTools) do
+            missingMsg = missingMsg .. amt .. " " .. toolName .. (amt > 1 and "s" or "") .. ", "
+        end
+        missingMsg = missingMsg:sub(1, -3)
+        notify("NewGun ❌", "You are missing: " .. missingMsg, 5)
+        return
+    else
+        notify("NewGun ✅", "You have all required tools!", 4)
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+    for _, cfg in ipairs(gripConfigs) do
+        local tool = backpack:FindFirstChild(cfg.name) or char:FindFirstChild(cfg.name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            task.wait(0.1)
+            tool.Parent = backpack
+            task.wait(0.1)
+            tool.Parent = char
+        end
+    end
+
+    --------------------------------------------------
+    -- STOP ANIMS + PLAY NEWGUN ANIMS
+    --------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    -- Main anim
+    local anim1 = Instance.new("Animation")
+    anim1.AnimationId = "rbxassetid://4713633512"
+    local track1 = humanoid:LoadAnimation(anim1)
+    track1:Play()
+    track1.TimePosition = 0
+    track1:AdjustSpeed(0)
+
+    -- Second anim: Calisthenics
+    local anim2 = Instance.new("Animation")
+    anim2.AnimationId = "rbxassetid://9830680869"
+    local track2 = humanoid:LoadAnimation(anim2)
+    track2:Play()
+    track2.TimePosition = 5.10
+    track2:AdjustSpeed(0)
+
+    -- Third anim: Optional gun pose
+    local anim3 = Instance.new("Animation")
+    anim3.AnimationId = "rbxassetid://10714389396"
+    local track3 = humanoid:LoadAnimation(anim3)
+    track3:Play()
+    track3.TimePosition = 1.50
+    track3:AdjustSpeed(0)
+end)
+
+
+
+
+
+
+addcmd('NewDih', {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM NOTIFICATION FUNCTION
+    --------------------------------------------------
+    local function notify(title, text, duration)
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+    local gripConfigs = {
+        { name = "Lipstick", pos = Vector3.new(3.099, -0.551, -0.65), rot = Vector3.new(2.631, 0.842, 2.64) },
+        { name = "Lipstick", pos = Vector3.new(-1.3, -0.35, 0.8), rot = Vector3.new(0, -0.873, -0.35) },
+        { name = "Lipstick", pos = Vector3.new(0.5, -0.35, 0.8), rot = Vector3.new(0, -0.873, -0.35) },
+        { name = "Lipstick", pos = Vector3.new(-0.401, -0.35, 0.8), rot = Vector3.new(0, -0.873, -0.35) },
+        { name = "Lipstick", pos = Vector3.new(-2.201, -0.35, 0.8), rot = Vector3.new(0, -0.873, -0.35) },
+    }
+
+    --------------------------------------------------
+    -- SMART TOOL CHECK
+    --------------------------------------------------
+    local availableTools = {}
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+    for _, obj in ipairs(char:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local missingTools = {}
+    local requiredCounts = {}
+    for _, t in ipairs(gripConfigs) do
+        requiredCounts[t.name] = (requiredCounts[t.name] or 0) + 1
+    end
+    for toolName, count in pairs(requiredCounts) do
+        local found = 0
+        for _, obj in ipairs(availableTools) do
+            if obj.Name == toolName then
+                found = found + 1
+            end
+        end
+        if found < count then
+            missingTools[toolName] = count - found
+        end
+    end
+
+    if next(missingTools) then
+        local missingMsg = ""
+        for toolName, amt in pairs(missingTools) do
+            missingMsg = missingMsg .. amt .. " " .. toolName .. (amt > 1 and "s" or "") .. ", "
+        end
+        missingMsg = missingMsg:sub(1, -3) -- remove last comma
+        notify("NewDih ❌", "You are missing: " .. missingMsg, 5)
+        return
+    else
+        notify("NewDih ✅", "You have all required tools!", 4)
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+    for _, cfg in ipairs(gripConfigs) do
+        local tool = backpack:FindFirstChild(cfg.name) or char:FindFirstChild(cfg.name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            task.wait(0.1)
+            tool.Parent = backpack
+            task.wait(0.1)
+            tool.Parent = char
+        end
+    end
+
+    --------------------------------------------------
+    -- STOP ANIMS + PLAY NEWDIH ANIMS
+    --------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    -- Main anim
+    local anim1 = Instance.new("Animation")
+    anim1.AnimationId = "rbxassetid://15963314052"
+    local track1 = humanoid:LoadAnimation(anim1)
+    track1:Play()
+    track1.TimePosition = 6.93
+    track1:AdjustSpeed(0)
+
+    -- Second anim: Calisthenics
+    local anim2 = Instance.new("Animation")
+    anim2.AnimationId = "rbxassetid://9830680869"
+    local track2 = humanoid:LoadAnimation(anim2)
+    track2:Play()
+    track2.TimePosition = 4.27
+    track2:AdjustSpeed(0)
+end)
+
+addcmd('NewDih2', {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM NOTIFICATION FUNCTION
+    --------------------------------------------------
+    local function notify(title, text, duration)
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+   local gripConfigs = {
+    { name = "Lipstick", pos = Vector3.new(6.697999954223633, -0.5509999990463257, -0.6499999761581421), rot = Vector3.new(2.630000114440918, 0.8410000205039978, 2.640000104904175) },
+    { name = "Lipstick", pos = Vector3.new(-1.2999999523162842, -0.3499999940395355, 0.800000011920929), rot = Vector3.new(-0, -0.8740000128746033, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(0.5, -0.3499999940395355, 0.800000011920929), rot = Vector3.new(-0, -0.8740000128746033, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-0.4009999930858612, -0.3499999940395355, 0.800000011920929), rot = Vector3.new(-0, -0.8740000128746033, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(3.0980000495910645, -0.5509999990463257, -0.6499999761581421), rot = Vector3.new(2.63100004196167, 0.8420000076293945, 2.640000104904175) },
+    { name = "Lipstick", pos = Vector3.new(3.999000072479248, -0.5509999990463257, -0.6499999761581421), rot = Vector3.new(2.630000114440918, 0.8410000205039978, 2.640000104904175) },
+    { name = "Lipstick", pos = Vector3.new(4.89900016784668, -0.5509999990463257, -0.6499999761581421), rot = Vector3.new(2.630000114440918, 0.8410000205039978, 2.640000104904175) },
+    { name = "Lipstick", pos = Vector3.new(-2.2009999752044678, -0.3499999940395355, 0.800000011920929), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(5.797999858856201, -0.5509999990463257, -0.6499999761581421), rot = Vector3.new(2.630000114440918, 0.8410000205039978, 2.640000104904175) },
+}
+
+    --------------------------------------------------
+    -- SMART TOOL CHECK
+    --------------------------------------------------
+    local availableTools = {}
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+    for _, obj in ipairs(char:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local missingTools = {}
+    local requiredCounts = {}
+    for _, t in ipairs(gripConfigs) do
+        requiredCounts[t.name] = (requiredCounts[t.name] or 0) + 1
+    end
+    for toolName, count in pairs(requiredCounts) do
+        local found = 0
+        for _, obj in ipairs(availableTools) do
+            if obj.Name == toolName then
+                found = found + 1
+            end
+        end
+        if found < count then
+            missingTools[toolName] = count - found
+        end
+    end
+
+    if next(missingTools) then
+        local missingMsg = ""
+        for toolName, amt in pairs(missingTools) do
+            missingMsg = missingMsg .. amt .. " " .. toolName .. (amt > 1 and "s" or "") .. ", "
+        end
+        missingMsg = missingMsg:sub(1, -3) -- remove last comma
+        notify("NewDih ❌", "You are missing: " .. missingMsg, 5)
+        return
+    else
+        notify("NewDih ✅", "You have all required tools!", 4)
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+    for _, cfg in ipairs(gripConfigs) do
+        local tool = backpack:FindFirstChild(cfg.name) or char:FindFirstChild(cfg.name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            task.wait(0.1)
+            tool.Parent = backpack
+            task.wait(0.1)
+            tool.Parent = char
+        end
+    end
+
+    --------------------------------------------------
+    -- STOP ANIMS + PLAY NEWDIH ANIMS
+    --------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    -- Main anim
+    local anim1 = Instance.new("Animation")
+    anim1.AnimationId = "rbxassetid://15963314052"
+    local track1 = humanoid:LoadAnimation(anim1)
+    track1:Play()
+    track1.TimePosition = 6.93
+    track1:AdjustSpeed(0)
+
+    -- Second anim: Calisthenics
+    local anim2 = Instance.new("Animation")
+    anim2.AnimationId = "rbxassetid://9830680869"
+    local track2 = humanoid:LoadAnimation(anim2)
+    track2:Play()
+    track2.TimePosition = 4.27
+    track2:AdjustSpeed(0)
+end)
+
+
+
+addcmd('HeliZ', {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM NOTIFICATION FUNCTION
+    --------------------------------------------------
+    local function notify(title, text, duration)
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+     local gripConfigs = {
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, -9.699999809265137), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-10.10099983215332, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, 8.300000190734863), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(7.400000095367432, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, 5.300000190734863), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, -6.801000118255615), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-7.199999809265137, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, 2.2990000247955322), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, -3.799999952316284), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-4.301000118255615, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(1.5, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.3459999561309814, 2.700000047683716, -1.1619999408721924), rot = Vector3.new(-1.4839999675750732, -0.028999999165534973, -3.0980000495910645) },
+    { name = "Cardboard", pos = Vector3.new(-1.2999999523162842, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.3459999561309814, -3.0999999046325684, -1.562999963760376), rot = Vector3.new(-1.4839999675750732, -0.028999999165534973, -3.0980000495910645) },
+    { name = "Cardboard", pos = Vector3.new(-1.4459999799728394, -2.934999942779541, 1.7380000352859497), rot = Vector3.new(-3.117000102996826, -0.028999999165534973, -3.0980000495910645) },
+    { name = "Cardboard", pos = Vector3.new(0.453000009059906, -2.9010000228881836, -1.562999963760376), rot = Vector3.new(-1.5, 0.3490000069141388, -3.11899995803833) },
+    { name = "Cardboard", pos = Vector3.new(4.5, 2.9000000953674316, -0.8009999990463257), rot = Vector3.new(-0, 0, -1.5709999799728394) },
+    { name = "Cardboard", pos = Vector3.new(-1.4459999799728394, -2.934999942779541, -1.2619999647140503), rot = Vector3.new(-3.117000102996826, -0.028999999165534973, -3.0980000495910645) },
+    { name = "Cardboard", pos = Vector3.new(-1.4459999799728394, 0.06400000303983688, -1.2619999647140503), rot = Vector3.new(-3.117000102996826, -0.028999999165534973, -3.0980000495910645) },
+    { name = "Cardboard", pos = Vector3.new(-1.3459999561309814, 0.06400000303983688, 1.6380000114440918), rot = Vector3.new(-3.117000102996826, -0.028999999165534973, -3.0980000495910645) },
+}
+
+
+    --------------------------------------------------
+    -- SMART TOOL CHECK
+    --------------------------------------------------
+    local availableTools = {}
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Cardboard" then
+            table.insert(availableTools, obj)
+        end
+    end
+    for _, obj in ipairs(char:GetChildren()) do
+        if obj.Name == "Cardboard" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local missingTools = {}
+    local requiredCounts = {}
+    for _, t in ipairs(gripConfigs) do
+        requiredCounts[t.name] = (requiredCounts[t.name] or 0) + 1
+    end
+    for toolName, count in pairs(requiredCounts) do
+        local found = 0
+        for _, obj in ipairs(availableTools) do
+            if obj.Name == toolName then
+                found = found + 1
+            end
+        end
+        if found < count then
+            missingTools[toolName] = count - found
+        end
+    end
+
+    if next(missingTools) then
+        local missingMsg = ""
+        for toolName, amt in pairs(missingTools) do
+            missingMsg = missingMsg .. amt .. " " .. toolName .. (amt > 1 and "s" or "") .. ", "
+        end
+        missingMsg = missingMsg:sub(1, -3) -- remove last comma
+        notify("HeliZ ❌", "You are missing: " .. missingMsg, 5)
+        return
+    else
+        notify("HeliZ ✅", "You have all required tools! Building heli...", 4)
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+    for _, cfg in ipairs(gripConfigs) do
+        local tool = backpack:FindFirstChild(cfg.name) or char:FindFirstChild(cfg.name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            task.wait(0.1)
+            tool.Parent = backpack
+            task.wait(0.1)
+            tool.Parent = char
+        end
+    end
+
+    --------------------------------------------------
+    -- STOP ANIMS + PLAY HELI ANIMS
+    --------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    -- Main anim
+    local anim1 = Instance.new("Animation")
+    anim1.AnimationId = "rbxassetid://807343012"
+    local track1 = humanoid:LoadAnimation(anim1)
+    track1:Play()
+    track1.TimePosition = 0
+    track1:AdjustSpeed(0)
+
+    -- Second anim
+    local anim2 = Instance.new("Animation")
+    anim2.AnimationId = "rbxassetid://9830680869"
+    local track2 = humanoid:LoadAnimation(anim2)
+    track2:Play()
+    track2.TimePosition = 4.27
+    track2:AdjustSpeed(0)
+end)
+
+
+addcmd('NewDih3', {}, function(args, speaker)
+    local player = game.Players.LocalPlayer
+    local char = player.Character or player.CharacterAdded:Wait()
+    local backpack = player:WaitForChild("Backpack")
+    local humanoid = char:FindFirstChildOfClass("Humanoid")
+    local TweenService = game:GetService("TweenService")
+
+    if not humanoid then
+        warn("Humanoid not found.")
+        return
+    end
+
+    --------------------------------------------------
+    -- 🔥 CUSTOM NOTIFICATION FUNCTION
+    --------------------------------------------------
+    local function notify(title, text, duration)
+        duration = duration or 4
+        local guiParent = player:WaitForChild("PlayerGui")
+        if guiParent:FindFirstChild("ZNotify") then
+            guiParent.ZNotify:Destroy()
+        end
+
+        local gui = Instance.new("ScreenGui")
+        gui.Name = "ZNotify"
+        gui.ResetOnSpawn = false
+        gui.Parent = guiParent
+
+        local frame = Instance.new("Frame")
+        frame.Size = UDim2.new(0, 320, 0, 70)
+        frame.Position = UDim2.new(.5, -160, -0.2, 0)
+        frame.BackgroundColor3 = Color3.fromRGB(25,25,25)
+        frame.BorderSizePixel = 0
+        frame.Parent = gui
+        Instance.new("UICorner", frame).CornerRadius = UDim.new(0,12)
+
+        local stroke = Instance.new("UIStroke", frame)
+        stroke.Color = Color3.fromRGB(60,60,60)
+        stroke.Thickness = 1.5
+
+        local titleLabel = Instance.new("TextLabel")
+        titleLabel.Text = title
+        titleLabel.Font = Enum.Font.GothamBold
+        titleLabel.TextSize = 16
+        titleLabel.TextColor3 = Color3.new(1,1,1)
+        titleLabel.BackgroundTransparency = 1
+        titleLabel.Size = UDim2.new(1,-20,0,25)
+        titleLabel.Position = UDim2.new(0,10,0,8)
+        titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+        titleLabel.Parent = frame
+
+        local textLabel = Instance.new("TextLabel")
+        textLabel.Text = text
+        textLabel.Font = Enum.Font.Gotham
+        textLabel.TextSize = 14
+        textLabel.TextColor3 = Color3.fromRGB(200,200,200)
+        textLabel.BackgroundTransparency = 1
+        textLabel.Size = UDim2.new(1,-20,0,25)
+        textLabel.Position = UDim2.new(0,10,0,32)
+        textLabel.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel.Parent = frame
+
+        -- Tween IN
+        TweenService:Create(
+            frame,
+            TweenInfo.new(.35, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+            {Position = UDim2.new(.5, -160, 0.03, 0)}
+        ):Play()
+
+        -- Remove after duration
+        task.delay(duration, function()
+            local tween = TweenService:Create(
+                frame,
+                TweenInfo.new(.3),
+                {Position = UDim2.new(.5, -160, -0.2, 0)}
+            )
+            tween:Play()
+            tween.Completed:Wait()
+            gui:Destroy()
+        end)
+    end
+
+    --------------------------------------------------
+    -- TOOL DATA
+    --------------------------------------------------
+   local gripConfigs = {
+    { name = "Lipstick", pos = Vector3.new(14.100000381469727, -1, -1.2009999752044678), rot = Vector3.new(3.135999917984009, 0.8560000061988831, 2.802000045776367) },
+    { name = "Lipstick", pos = Vector3.new(0.2980000078678131, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-0.6019999980926514, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-1.5, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-2.4010000228881836, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-3.299999952316284, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-4.199999809265137, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-5.099999904632568, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-6, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-6.901000022888184, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-7.801000118255615, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-8.699999809265137, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-9.60099983215332, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-10.5, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-11.399999618530273, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-12.300999641418457, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+    { name = "Lipstick", pos = Vector3.new(-13.199999809265137, -0.8510000109672546, 1), rot = Vector3.new(-0, -0.8730000257492065, -0.35100001096725464) },
+}
+
+    --------------------------------------------------
+    -- SMART TOOL CHECK
+    --------------------------------------------------
+    local availableTools = {}
+    for _, obj in ipairs(backpack:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+    for _, obj in ipairs(char:GetChildren()) do
+        if obj.Name == "Lipstick" then
+            table.insert(availableTools, obj)
+        end
+    end
+
+    local missingTools = {}
+    local requiredCounts = {}
+    for _, t in ipairs(gripConfigs) do
+        requiredCounts[t.name] = (requiredCounts[t.name] or 0) + 1
+    end
+    for toolName, count in pairs(requiredCounts) do
+        local found = 0
+        for _, obj in ipairs(availableTools) do
+            if obj.Name == toolName then
+                found = found + 1
+            end
+        end
+        if found < count then
+            missingTools[toolName] = count - found
+        end
+    end
+
+    if next(missingTools) then
+        local missingMsg = ""
+        for toolName, amt in pairs(missingTools) do
+            missingMsg = missingMsg .. amt .. " " .. toolName .. (amt > 1 and "s" or "") .. ", "
+        end
+        missingMsg = missingMsg:sub(1, -3) -- remove last comma
+        notify("NewDih ❌", "You are missing: " .. missingMsg, 5)
+        return
+    else
+        notify("NewDih ✅", "You have all required tools!", 4)
+    end
+
+    --------------------------------------------------
+    -- EQUIP + GRIP
+    --------------------------------------------------
+    for _, cfg in ipairs(gripConfigs) do
+        local tool = backpack:FindFirstChild(cfg.name) or char:FindFirstChild(cfg.name)
+        if tool then
+            tool.Parent = char
+            task.wait(0.1)
+            tool.Grip = CFrame.new(cfg.pos) * CFrame.Angles(cfg.rot.X, cfg.rot.Y, cfg.rot.Z)
+            task.wait(0.1)
+            tool.Parent = backpack
+            task.wait(0.1)
+            tool.Parent = char
+        end
+    end
+
+    --------------------------------------------------
+    -- STOP ANIMS + PLAY NEWDIH ANIMS
+    --------------------------------------------------
+    for _, track in ipairs(humanoid:GetPlayingAnimationTracks()) do
+        track:Stop()
+    end
+
+    local animate = char:FindFirstChild("Animate")
+    if animate then
+        animate.Disabled = true
+    end
+
+    -- Main anim
+    local anim1 = Instance.new("Animation")
+    anim1.AnimationId = "rbxassetid://15963314052"
+    local track1 = humanoid:LoadAnimation(anim1)
+    track1:Play()
+    track1.TimePosition = 6.93
+    track1:AdjustSpeed(0)
+
+    -- Second anim: Calisthenics
+    local anim2 = Instance.new("Animation")
+    anim2.AnimationId = "rbxassetid://9830680869"
+    local track2 = humanoid:LoadAnimation(anim2)
+    track2:Play()
+    track2.TimePosition = 4.27
+    track2:AdjustSpeed(0)
+end)
 
 
 
